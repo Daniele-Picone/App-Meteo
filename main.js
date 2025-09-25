@@ -13,7 +13,7 @@ searchBtn.addEventListener("click", () => {
 });
 
 async function getWeather(city) {
-    const url = `http://api.weatherapi.com/v1/forecast.json?key=${apiKey}&q=${encodeURIComponent(city)}&days=7&lang=it`;
+    const url = `https://api.weatherapi.com/v1/forecast.json?key=${apiKey}&q=${encodeURIComponent(city)}&days=7&lang=it`;
 
     try {
         const response = await fetch(url);
